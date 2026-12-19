@@ -4,7 +4,7 @@ Game Boy and Game Boy Color translations made by Claude - Opus 5.5
 <!-- patch-list:start -->
 ## Game Boy and Game Boy Color translation patches — newest first
 
-Every `.bps` / `.ips` Game Boy and Game Boy Color translation patch found by [Gameboy_bps_repo](https://github.com/mariovirgili/Gameboy_bps_repo) (mariovirgili, Cloogr), catalog of 2026-12-18: the newest version of each translation, 35 releases. A game translated by more than one author appears once for each. This list is updated automatically after each catalog update.
+Every `.bps` / `.ips` Game Boy and Game Boy Color translation patch found by [Gameboy_bps_repo](https://github.com/mariovirgili/Gameboy_bps_repo) (mariovirgili, Cloogr), catalog of 2026-12-19: the newest version of each translation, 35 releases. A game translated by more than one author appears once for each. This list is updated automatically after each catalog update.
 
 | Date | Author | Game | System | Release | Patch files | Language |
 | --- | --- | --- | --- | --- | --- | --- |
