@@ -10,10 +10,11 @@ Game Boy and Game Boy Color translations made by Claude - Opus 5.5
 <!-- patch-list:start -->
 ## Game Boy and Game Boy Color translation patches — newest first
 
-Every `.bps` / `.ips` Game Boy and Game Boy Color translation patch found by [Gameboy_bps_repo](https://github.com/mariovirgili/Gameboy_bps_repo) (mariovirgili, Cloogr), catalog of 2026-12-21: the newest version of each translation, 40 releases. A game translated by more than one author appears once for each. This list is updated automatically after each catalog update.
+Every `.bps` / `.ips` Game Boy and Game Boy Color translation patch found by [Gameboy_bps_repo](https://github.com/mariovirgili/Gameboy_bps_repo) (mariovirgili, Cloogr), catalog of 2026-12-21: the newest version of each translation, 41 releases. A game translated by more than one author appears once for each. This list is updated automatically after each catalog update.
 
 | Date | Author | Game | System | Release | Patch files | Language |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-21 | [mariovirgili](https://github.com/mariovirgili/Gameboy-AI_Translation) | Monster Race 2 | Game Boy Color | [[GBC Release] Monster Race 2 (Game Boy Color) - English v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MonsterRace2GBC_0.9) | Monster.Race.2.GBC.EN.v0.9.ALL.CAPS, Monster.Race.2.GBC.EN.v0.9 | English |
 | 2026-12-21 | [Cloogr](https://github.com/PokemonGoDB/gameboy-english-patches) | Trump Boy English -rc1 | Game Boy | [Trump Boy English v1.0-rc1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/trump-boy-v1.0-rc1) | trump-boy-en-1.0-rc1 | English |
 | 2026-12-21 | [Cloogr](https://github.com/PokemonGoDB/gameboy-english-patches) | Pocket Love 2 | Game Boy | [Pocket Love 2 - English patch v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/pocket-love-2-v1.0.1) | pocket-love-2-en-1.0.1 | English |
 | 2026-12-21 | [Cloogr](https://github.com/PokemonGoDB/gameboy-english-patches) | Othello World | Game Boy | [Othello World English v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/othello-world-v1.0) | othello-world-en-1.0 | English |
