@@ -1,6 +1,12 @@
 # Gameboy-AI_Translation
 Game Boy and Game Boy Color translations made by Claude - Opus 5.5
 
+## Game Boy Advance translation patches
+
+| Date | Game | Release | Language |
+| --- | --- | --- | --- |
+| 2026-12-22 | Magical Vacation | [[GBA Release] Magical Vacation (Game Boy Advance) - English v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MagicalVacationGBA_0.9) | English |
+
 <!-- patch-list:start -->
 ## Game Boy and Game Boy Color translation patches — newest first
 
