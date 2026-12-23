@@ -5,6 +5,7 @@ Game Boy and Game Boy Color translations made by Claude - Opus 5.5
 
 | Date | Game | Release | Language |
 | --- | --- | --- | --- |
+| 2026-12-23 | Angelique | [[GBA Release] Angelique (Game Boy Advance) - English v0.9.c](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/AngeliqueGBA_0.9.c) | English |
 | 2026-12-23 | Wizardry Summoner | [[GBA Release] Wizardry Summoner (Game Boy Advance) - English v0.9.c](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/WizardrySummonerGBA_0.9.c) | English |
 | 2026-12-22 | Magical Vacation | [[GBA Release] Magical Vacation (Game Boy Advance) - English v0.9](https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/MagicalVacationGBA_0.9) | English |
 
