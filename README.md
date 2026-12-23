@@ -12,7 +12,7 @@ Game Boy and Game Boy Color translations made by Claude - Opus 5.5
 <!-- patch-list:start -->
 ## Game Boy and Game Boy Color translation patches — newest first
 
-Every `.bps` / `.ips` Game Boy and Game Boy Color translation patch found by [Gameboy_bps_repo](https://github.com/mariovirgili/Gameboy_bps_repo) (mariovirgili, Cloogr), catalog of 2026-12-23: the newest version of each translation, 166 releases. A game translated by more than one author appears once for each. This list is updated automatically after each catalog update.
+Every `.bps` / `.ips` Game Boy and Game Boy Color translation patch found by [Gameboy_bps_repo](https://github.com/mariovirgili/Gameboy_bps_repo) (mariovirgili, Cloogr), catalog of 2026-12-23: the newest version of each translation, 167 releases. A game translated by more than one author appears once for each. This list is updated automatically after each catalog update.
 
 | Date | Author | Game | System | Release | Patch files | Language |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -72,6 +72,7 @@ Every `.bps` / `.ips` Game Boy and Game Boy Color translation patch found by [Ga
 | 2026-12-23 | [Cloogr](https://github.com/PokemonGoDB/gameboy-english-patches) | Kindaichi Shounen no Jikenbo: 10 Nenme no Shoutaijou | Game Boy Color | [Kindaichi Shounen no Jikenbo: 10 Nenme no Shoutaijou - English v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/kindaichi-v1.0) | kindaichi-en-1.0 | English |
 | 2026-12-23 | [Cloogr](https://github.com/PokemonGoDB/gameboy-english-patches) | Jinsei Game Densetsu | Game Boy | [Jinsei Game Densetsu English v1.0.1](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jinsei-game-densetsu-v1.0.1) | jinsei-game-densetsu-en-1.0.1 | English |
 | 2026-12-23 | [Cloogr](https://github.com/PokemonGoDB/gameboy-english-patches) | Jikuu Senki Mu | Game Boy | [Jikuu Senki Mu English v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/jikuu-senki-mu-v1.0) | jikuu-senki-mu-en-v1.0 | English |
+| 2026-12-23 | [Cloogr](https://github.com/PokemonGoDB/gameboy-english-patches) | Hunter x Hunter: Hunter no Keifu | Game Boy Color | [Hunter x Hunter: Hunter no Keifu - English v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hunter-x-hunter-keifu-v1.0) | hunter-x-hunter-keifu-en-1.0 | English |
 | 2026-12-23 | [Cloogr](https://github.com/PokemonGoDB/gameboy-english-patches) | Hello Kitty's Bead Factory | Game Boy Color | [Hello Kitty's Bead Factory English v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/hello-kitty-beads-v1.0) | hello-kitty-beads-en-1.0 | English |
 | 2026-12-23 | [Cloogr](https://github.com/PokemonGoDB/gameboy-english-patches) | Guruguru Garakutas | Game Boy Color | [Guruguru Garakutas v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/guruguru-garakutas-v1.0) | guruguru-garakutas-en-1.0 | English |
 | 2026-12-23 | [Cloogr](https://github.com/PokemonGoDB/gameboy-english-patches) | Go Go Ackman | Game Boy | [Go Go Ackman English v1.0](https://github.com/PokemonGoDB/gameboy-english-patches/releases/tag/go-go-ackman-v1.0) | go-go-ackman-en-1.0 | English |
